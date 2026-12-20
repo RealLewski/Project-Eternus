@@ -1,6 +1,6 @@
 {
-  "version": "1.12.0",
-  "file": "ProjectEternus-Setup-1.12.0.exe",
-  "sha256": "286ce4c53018b04886222f3cc82b00ab0d007da254f9917186d7e4269d1ab40d",
-  "notes": "Project Eternus is now ice blue, the colour of the Eternus rank."
+  "version": "1.12.1",
+  "file": "ProjectEternus-Setup-1.12.1.exe",
+  "sha256": "96aa9ffcaf9879259f9e0fd4157a655e8d767dbc06e83ac5b32fe14049842d17",
+  "notes": "Builds hold steady from night to night, far fewer unproven slots, new themes, and a fix for the error on fresh installs."
 }
