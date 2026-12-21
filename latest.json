@@ -1,6 +1,6 @@
 {
-  "version": "1.12.1",
-  "file": "ProjectEternus-Setup-1.12.1.exe",
-  "sha256": "96aa9ffcaf9879259f9e0fd4157a655e8d767dbc06e83ac5b32fe14049842d17",
-  "notes": "Builds hold steady from night to night, far fewer unproven slots, new themes, and a fix for the error on fresh installs."
+  "version": "1.12.2",
+  "file": "ProjectEternus-Setup-1.12.2.exe",
+  "sha256": "9452cab586dae71dc28a24468bae41f5a181817ee67f7645e76370c21ab6354b",
+  "notes": "Fixes the main build and its style tab showing different items, and a false Build rules failure in Health."
 }
