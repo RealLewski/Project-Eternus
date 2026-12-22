@@ -1,6 +1,6 @@
 {
-  "version": "1.12.2",
-  "file": "ProjectEternus-Setup-1.12.2.exe",
-  "sha256": "9452cab586dae71dc28a24468bae41f5a181817ee67f7645e76370c21ab6354b",
-  "notes": "Fixes the main build and its style tab showing different items, and a false Build rules failure in Health."
+  "version": "1.12.3",
+  "file": "ProjectEternus-Setup-1.12.3.exe",
+  "sha256": "bd806eb9bb9fa20cbf9bf2af343e7c412819d6ed12404db1474867851af1bba3",
+  "notes": "Needed to keep getting match data: the data service changed its file format. Also lets you mark your team during the countdown."
 }
