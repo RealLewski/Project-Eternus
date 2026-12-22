@@ -79,6 +79,7 @@ Every version and its changes are listed under [Releases](https://github.com/Rea
 ## Privacy and safety
 
 - **What it reads:** Deadlock's `console.log`, to detect your matches, and public match data and the public spectator broadcast through [deadlock-api.com](https://deadlock-api.com).
+- **What it looks at on screen:** during a match, with Deadlock in front, the overlay copies the small area behind its own panels for the glass effect, and a thin strip around the match clock so its timers stop when the game is paused. Those pictures are not saved or sent. The clock reading can be turned off in the overlay's Timers settings.
 - **What it never does:** it does not read or change game memory or game files.
 - **Where it runs:** on your own PC. Your settings and data stay there.
 - **The overlay** is a separate, click-through window drawn over the game. How Valve treats any third-party overlay is Valve's decision, so use it at your own judgment.

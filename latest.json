@@ -1,6 +1,6 @@
 {
-  "version": "1.12.3",
-  "file": "ProjectEternus-Setup-1.12.3.exe",
-  "sha256": "bd806eb9bb9fa20cbf9bf2af343e7c412819d6ed12404db1474867851af1bba3",
-  "notes": "Needed to keep getting match data: the data service changed its file format. Also lets you mark your team during the countdown."
+  "version": "1.12.4",
+  "file": "ProjectEternus-Setup-1.12.4.exe",
+  "sha256": "a34ba3200f51ac1620cdf228056eb175e4756f30c6fcdfc216f80f18af7f99d9",
+  "notes": "Overlay timers now stop when the game is paused, by following the match clock on your own screen."
 }
