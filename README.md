@@ -44,7 +44,7 @@ It is a fan project and is not affiliated with or endorsed by Valve.
 
 - **Pick the enemy team** and the build re-tests itself against those six heroes.
 - **Counter items,** with how much each one helps against that team.
-- **Live match tracking:** the app finds your match during the countdown and shows both teams, their ranks and the heroes that counter yours.
+- **Live match tracking:** the app finds your match during the countdown, lists the heroes in it, and shows both teams, their ranks and the heroes that counter yours about a minute later.
 
 ### Review your own play
 
@@ -58,17 +58,17 @@ It is a fan project and is not affiliated with or endorsed by Valve.
 
 <img src="docs/shot-settings.png" alt="The settings page" width="100%">
 
-- **An in-game overlay** with timers for the things that matter, placed where you want them.
+- **An in-game overlay** with timers for the things that matter, placed where you want them. The timers follow the match clock on your screen, so they stop when the game is paused.
 - **Themes, accent colours, backdrops and sound sets.**
 - **A hotkey** to show and hide the window over the game. The app otherwise sits in the system tray.
 
 ## Install
 
-1. **[Download the installer](https://github.com/RealLewski/Project-Eternus/releases/latest)** (21 MB, Windows 10 or 11, 64-bit) and run it.
+1. **[Download the installer](https://github.com/RealLewski/Project-Eternus/releases/latest)** (25 MB, Windows 10 or 11, 64-bit) and run it.
 2. Windows will say the publisher is unknown, because the installer is not signed. Choose **More info**, then **Run anyway**.
 3. In Steam, right-click Deadlock, open **Properties**, and add `-condebug` to **Launch Options**. This lets the app see which match you are in.
 4. Open Project Eternus. A short guide walks you through linking your Steam profile.
-5. Leave Deadlock closed during the first data download. It needs several gigabytes of disk space and takes a while.
+5. High-rank builds for every hero are there right away, and your last games load within a few minutes. In the background the app downloads match data to work out its own builds at your rank. That takes an hour or more, needs several gigabytes of disk space, and only starts while Deadlock is closed.
 
 ## Updating
 
