@@ -59,6 +59,7 @@ It is a fan project and is not affiliated with or endorsed by Valve.
 <img src="docs/shot-settings.png" alt="The settings page" width="100%">
 
 - **An in-game overlay** with timers for the things that matter, placed where you want them. The timers follow the match clock on your screen, so they stop when the game is paused.
+- **Counter hints,** if you want them: one line that names the enemy who is ahead and the item from your build that answers them.
 - **Themes, accent colours, backdrops and sound sets.**
 - **A hotkey** to show and hide the window over the game. The app otherwise sits in the system tray.
 
@@ -83,6 +84,10 @@ Every version and its changes are listed under [Releases](https://github.com/Rea
 - **What it never does:** it does not read or change game memory or game files.
 - **Where it runs:** on your own PC. Your settings and data stay there.
 - **The overlay** is a separate, click-through window drawn over the game. How Valve treats any third-party overlay is Valve's decision, so use it at your own judgment.
+
+## Found a problem?
+
+Use **Report a problem** in Settings, under Health. It collects what is needed, shows it to you first, and opens it as an issue here. You can also [open an issue](https://github.com/RealLewski/Project-Eternus/issues) yourself.
 
 ## Questions
 

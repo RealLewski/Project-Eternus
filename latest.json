@@ -1,6 +1,6 @@
 {
-  "version": "1.13.0",
-  "file": "ProjectEternus-Setup-1.13.0.exe",
-  "sha256": "1f5c74c3abe7860a9af67cec808e9cefdecf81f8aa592ad05b9c2cd119a4494c",
-  "notes": "New installs show builds and your own games right away. Timers for The Broker's booth, and news within minutes."
+  "version": "1.14.0",
+  "file": "ProjectEternus-Setup-1.14.0.exe",
+  "sha256": "2bcf6a7619fe8b4460260ccc2f80deaadc6030f4002c167538e2ca3c42a8a4a0",
+  "notes": "Report a problem from Settings, counter hints in the overlay (off by default), and event timers that update without a new version."
 }
